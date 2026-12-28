@@ -400,5 +400,5 @@
   M.on('vozes', () => { if (aba === 'cfg') pintarCfg(); });
   M.on('projeto', () => { M.mapa.analisar(); aberto = null; cabecalho(); });
   (async () => { cabecalho(); await M.conv.carregar(); await M.criar.carregar(); const u = localStorage.getItem('skmapa:ultimo'); if (u) { try { await M.abrirProjeto(u); } catch (e) {} } irPara('proj'); })();
-  if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) (function(){return new Promise(function(){})})('sw.js').catch(() => {});
 })(window.M);
